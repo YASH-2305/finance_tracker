@@ -4,7 +4,6 @@ A command-line based Personal Finance Tracker built using Python and SQLite.
 It helps users manage transactions, track budgets, and generate financial insights with smart recommendations.
 
 ---
-
      Features
 
 - Add income and expense transactions
